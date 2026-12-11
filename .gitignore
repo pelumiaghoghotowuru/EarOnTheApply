@@ -8,6 +8,7 @@ config/sheets_config.json
 # Python files
 __pycache__/
 *.py[cod]
+env/
 venv/
 .venv/
 
