@@ -1,0 +1,20 @@
+# Google API Credentials and tokens
+config/credentials.json
+config/token.json
+config/token_personal.json
+config/token_jobs.json
+config/sheets_config.json
+
+# Python files
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# IDE files
+.vs/
+.idea/
+
+# Other
+.env
+exports/
