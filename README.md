@@ -1,7 +1,7 @@
 EarOnTheApply
 
-A play of words on the phrase,"Keep Your Ear On The Ground", the python application is a way for me to keep track of job applications
-and measure the potential success rate between different provinces I have applied to, the different job titles, and job search engines. 
+A play of words on the phrase, "Keep Your Ear On The Ground", the Python application is a way for me to keep track of job applications
+and measure potential success rates across different provinces I have applied to, job titles, and job search engines. 
 
 Features
 
@@ -18,7 +18,7 @@ Technologies
 Python: Codebase is written entirely in Python
 Gmail API, Google Sheets API, and Google OAuth 2.0: Google Cloud APIs and OAuth Client ID that were enabled for data retrival and storage
 Google API Python Client and BeautifulSoup: Python dependencies and libraries needed to access the Google APIs
-PostGreSQL: Storing Information in a database which would later be used in Power BI
+PostgreSQL: Storing Information in a database which would later be used in Power BI
 Power BI: For data visualization
 
 Project Structure
@@ -87,5 +87,5 @@ The application uses the source account and Gmail message ID to identify unique 
 Existing records are preserved while newly discovered emails are appended.
 
 Security
-OAuth credentials, access tokens, and spreadsheet configuration files are excluded from version control through .gitignore.
+The application excludes OAuth credentials, access tokens, and spreadsheet configuration files from version control via .gitignore.
 The application uses read-only Gmail access and does not download email attachments. Attachment filenames are collected as metadata.
